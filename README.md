@@ -1,26 +1,12 @@
-### About me
+I'm a graduate student at the Space Science Institute, Macau University of Science and Technology, and a backend developer intern at Alibaba. At school my work leans toward space science data, lunar and planetary applications, and ground penetrating radar (GPR) simulation. At work I mostly write backend code and work around data infrastructure.
 
-I am a graduate student at the Space Science Institute, Macau University of Science and Technology.Backend developer intern at Alibaba
+Those two worlds share more bugs than you'd expect. Both deal with messy inputs and formats that disagree, and a quietly wrong number is much harder to catch than a crash. So most of my open source pull requests fix validation, boundary conditions, and error handling.
 
-My current interests are around space science data, lunar and planetary applications, ground penetrating radar simulation, computer vision, and Python tools for research workflows.
+Because of my research, I spend a fair amount of time with FDTD simulations in [gprMax](https://github.com/gprMax/gprMax). I've had two PRs merged there: one rejecting plane-wave sources whose TFSF boundary leaves the background grid ([#980](https://github.com/gprMax/gprMax/pull/980)), and one improving validation errors and UTF-8 input handling ([#979](https://github.com/gprMax/gprMax/pull/979)). The engineering side of my work pulls me toward data systems. I've contributed small, mostly bug-fix PRs to Apache projects: coalescing concurrent schema cache misses in [paimon-rust](https://github.com/apache/paimon-rust/pull/1815) and aligning bucket-key trimming with Java ([#1935](https://github.com/apache/paimon-rust/pull/1935)); rejecting unparseable timestamps in [hudi-rs](https://github.com/apache/hudi-rs/pull/1434); fixing pre-1970 timestamp formatting in [iceberg-cpp](https://github.com/apache/iceberg-cpp/pull/1297) and OAuth error prefixes in [iceberg-go](https://github.com/apache/iceberg-go/pull/3045); and rejecting non-positive theta values when decoding sketches in [datasketches-go](https://github.com/apache/datasketches-go/pull/260). I've also sent patches to projects like [chitu](https://github.com/thu-pacman/chitu/pull/147) and [snmalloc](https://github.com/microsoft/snmalloc/pull/909) when I ran into something broken and had time to dig in.
 
-I am still early in the process, so I try to keep this profile honest: less about polished achievements, more about what I am learning, building, testing, and slowly improving.
+Outside coursework I still poke at low-frequency A-share data from time to time. Market series and satellite or radar data are very different datasets, but they reward the same habit: public data is useful, and I don't trust a plot until I've checked what my script assumed about it. In practice that means keeping assumptions explicit, preferring small tests over clever pipelines, and writing a first version simple enough to debug when it misbehaves. I use AI tools to read unfamiliar code and sketch scripts, but I run the tests and read the diff myself before putting my name on a PR.
 
-### What I am exploring
-
-- Space science data analysis and lunar / planetary computer vision
-- GPR and FDTD simulation workflows, especially around gprMax
-- Python research tooling, data cleaning, and reproducible experiments
-- Low-frequency A-share quant research with careful data quality checks
-- Practical AI-assisted coding for research, automation, and code reading
-
-### How I like to work
-
-- Keep assumptions visible
-- Treat free or public data as useful but untrusted
-- Prefer small tests and readable pipelines
-- Build first versions that are simple enough to understand
-- Let code support research instead of pretending to replace thinking
+I'm still early in my career and I try to keep this page honest about that. I learn the most from reading other people's code and from detailed review comments on mine. Running CI on my own fork first and keeping PRs small and focused is my way of respecting a maintainer's time. If you spot a bad assumption in something I wrote, pointing it out with a concrete example is always welcome.
 
 ---
 
