@@ -21,9 +21,3 @@ Treat free or public data as useful but untrusted
 Prefer small tests and readable pipelines
 Build first versions that are simple enough to understand
 Let code support research instead of pretending to replace thinking
-
----
-
-<p align="center">
-  Learning in public, building carefully.
-</p>
